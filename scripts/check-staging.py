@@ -11,7 +11,7 @@ for path in html_files:
     html = path.read_text()
     if "<head" in html:
         assert 'content="noindex, nofollow"' in html, f"Missing noindex: {path}"
-    assert not re.search(r"google-analytics\.com|googletagmanager\.com|UA-165031992-2", html), f"Analytics in {path}"
+    assert not re.search(r"google-analytics\.com|googletagmanager\.com|cloudflareinsights\.com|UA-165031992-2", html), f"Analytics in {path}"
 # Staging may load the consent-gated local integration with its own GA4 ID.
 configs = [Path(name).read_text() for name in ('_config.yml', '_config.staging.yml')]
 def measurement(text):

@@ -6,6 +6,8 @@ google_analytics: G-68CVWTTNZ4
 analytics_host: staging.johnapaz.com
 analytics_environment: staging
 staging: true
+# Production-only cookieless page counts.
+cloudflare_web_analytics_token: false
 exclude:
   - backend
   - CNAME
