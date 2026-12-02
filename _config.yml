@@ -38,6 +38,8 @@ permalink: /:categories/:title:/
 google_analytics: G-1ESYN701VR
 analytics_host: johnapaz.com
 analytics_environment: production
+# Cookieless page counts (Cloudflare Web Analytics). Public beacon token, not a credential.
+cloudflare_web_analytics_token: 561f827041ce4869bb86b2b1926faf31
 
 # Breadcrumbs
 breadcrumbs:

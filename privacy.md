@@ -17,4 +17,6 @@ Your consent preference is stored in your browser separately from analytics cook
 
 User and event data retention is set to 14 months, with automatic renewal on new user activity disabled. These settings do not govern most aggregated standard reports. Google Signals and enhanced measurement are disabled. Production and staging activation is verified separately.
 
+The production site also counts page views with Cloudflare Web Analytics. It sets no cookies, stores nothing in your browser and doesn't track you across sites, so it runs without a consent choice. It records the page path, the referring site, and broad browser, device and country information. It isn't used on the admin area, this page, staging or local development.
+
 Questions? [Email John](mailto:johnapaz@gmail.com).
